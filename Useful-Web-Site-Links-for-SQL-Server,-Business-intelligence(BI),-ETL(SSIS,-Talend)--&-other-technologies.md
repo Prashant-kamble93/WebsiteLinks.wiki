@@ -29,6 +29,8 @@
 
 * https://www.w3resource.com/sql/sql-procedure.php
 
+* https://www.c-sharpcorner.com/UploadFile/0c1bb2/insertselectupdate-delete-records-in-single-stored-proce/
+
 **Functions** :
 * http://www.c-sharpcorner.com/UploadFile/b926a6/function-operation-in-sql-database/
 
@@ -122,7 +124,7 @@ WHERE `ID` IN (1,3);
 
 * https://stackoverflow.com/questions/7392730/what-does-sql-clause-group-by-1-mean
 
-**Dynamic SQL server ** : 
+**Dynamic SQL server** : 
 * https://www.codeproject.com/Articles/20815/Building-Dynamic-SQL-In-a-Stored-Procedure
 
 **Split in SQL Server** : 
@@ -172,5 +174,41 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 * https://docs.microsoft.com/en-us/azure/architecture/patterns/materialized-view
 
 * http://aboutsqlserver.com/2011/03/24/indexed-materialized-views-in-microsoft-sql-server/
+
+
+**SQL Server Execution Plan** : 
+* https://www.c-sharpcorner.com/article/sql-server-execution-plans/
+
+**Logical joins vs Physical joins** : 
+* https://sqlwithmanoj.com/2010/10/06/physical-join-vs-logical-join/
+
+**Joins in SQL Server** : 
+
+1. **Logical joins** :
+* https://blogs.msdn.microsoft.com/craigfr/2006/07/19/introduction-to-joins/
+
+2. **Physical joins** : 
+ 1. Nested loop join :
+* https://blogs.msdn.microsoft.com/craigfr/2006/07/26/nested-loops-join/
+
+ 2. Merge join-
+* https://blogs.msdn.microsoft.com/craigfr/2006/08/03/merge-join/
+
+ 3. Hash join-
+* https://blogs.msdn.microsoft.com/craigfr/2006/08/10/hash-join/
+
+**Nested loop,Merge and Hash join** :
+* http://www.madeiradata.com/loop-hash-and-merge-join-types/
+
+* http://www.sqlserverblogforum.com/2011/10/merge-join-vs-hash-join-vs-nested-loop-join/
+
+* http://www.sqlrelease.com/nested-loop-merge-and-hash-joins-in-sql-server
+
+**Insert multiple records** : 
+* https://blog.sqlauthority.com/2007/06/08/sql-server-insert-multiple-records-using-one-insert-statement-use-of-union-all/
+
+
+
+
 
 
