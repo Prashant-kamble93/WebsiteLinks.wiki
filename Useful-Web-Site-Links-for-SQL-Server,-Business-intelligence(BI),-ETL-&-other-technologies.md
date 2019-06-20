@@ -71,4 +71,8 @@ WHERE `ID` IN (1,3);
 **Insert multiple rows** : 
 * https://stackoverflow.com/questions/2624713/how-do-i-insert-multiple-rows-without-repeating-the-insert-into-dbo-blah-part
 
+**SQL Server Pivot** : 
+* https://www.techonthenet.com/sql_server/pivot.php
 
+**real-world-examples-of-3-table-joins-in-SQL** : 
+* https://www.quora.com/What-are-some-real-world-examples-of-3-table-joins-in-SQL
