@@ -61,11 +61,11 @@
 **Functions vs Procedure(SQL Server)**
 * https://stackoverflow.com/questions/1179758/function-vs-stored-procedure-in-sql-server
 
-**Transaction(SQL Server)**
+**Transaction(SQL Server)** : 
 * http://www.c-sharpcorner.com/UploadFile/84c85b/understanding-transactions-in-sql-server/
 
-**How-to-update-two-or-more-tables(SQL Server)**
+**How-to-update-two-or-more-tables(SQL Server)** : 
 * http://thewebthought.blogspot.com/2011/11/sql-how-to-update-two-or-more-tables-at.html
 
-**Can-we-create-two-tables-with-same-name** 
+**Can-we-create-two-tables-with-same-name** : 
 * http://www.techbrothersit.com/2015/03/can-we-create-two-tables-with-same-name.html
