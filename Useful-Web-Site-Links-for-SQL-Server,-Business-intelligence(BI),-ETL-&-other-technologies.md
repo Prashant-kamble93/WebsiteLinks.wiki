@@ -48,3 +48,27 @@
 * http://searchsqlserver.techtarget.com/feature/Using-the-ORDER-BY-clause-of-the-SELECT-query-in-SQL
 
 * https://msbiskills.com/2018/01/
+
+**Multiple foreign keys** : 
+* https://www.sqlservercentral.com/Forums/Topic1540629-3077-1.aspx
+
+**Update multiple columns** : 
+* http://www.dofactory.com/sql/update
+
+**Update multiple rows** : 
+* https://stackoverflow.com/questions/11563869/update-multiple-rows-with-different-values-in-a-single-sql-query
+
+* http://grammarofdev.blogspot.in/2013/11/sql-update-multiple-rows-with-single.html
+
+### ex.:
+UPDATE `membership_list`
+  SET `Country` = CASE `ID`
+    WHEN '1' THEN 'Antarctica'
+    WHEN '3' THEN 'Canada'
+  END
+WHERE `ID` IN (1,3);
+
+**Insert multiple rows** : 
+* https://stackoverflow.com/questions/2624713/how-do-i-insert-multiple-rows-without-repeating-the-insert-into-dbo-blah-part
+
+
