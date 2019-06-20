@@ -31,6 +31,14 @@
   6. **Indexes with Included Columns in SQL Server** : 
      * https://docs.microsoft.com/en-us/sql/relational-databases/indexes/create-indexes-with-included-columns?view=sql-server-2017
 
+**Covered Indexes** : 
+* https://www.sqlconsulting.com/news1107.htm
+
+**Columnstore indexes** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/indexes/columnstore-indexes-overview?view=sql-server-2017
+
+* https://www.c-sharpcorner.com/blogs/columnstore-index-in-sql-server
+
 **SQL training** :
 * https://winand.at/
 
@@ -58,6 +66,9 @@
 
 **Stored Procedure Vs Function** :
 * https://www.c-sharpcorner.com/UploadFile/2072a9/store-procedure-vs-function-in-sql-server/
+
+**Stored Procedure With Real Time Scenario In SQL Server** : 
+* https://www.c-sharpcorner.com/blogs/store-procedure-with-real-time-scenario-in-sql-server
 
 **Functions** :
 * http://www.c-sharpcorner.com/UploadFile/b926a6/function-operation-in-sql-database/
@@ -476,7 +487,32 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 
 * https://www.codeproject.com/Articles/38991/A-Closer-Look-Inside-RAISERROR-SQLServer-2005
 
+**STRING_ESCAPE** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/functions/string-escape-transact-sql?view=sql-server-2017
 
+**Choose function** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/functions/logical-functions-choose-transact-sql?view=sql-server-2017
+
+**SQL Server Scenarios** : 
+* http://www.techbrothersit.com/search/label/SQL%20Server%202016
+
+* https://www.tutorialgateway.org/sql-choose-function/
+
+* https://www.c-sharpcorner.com/blogs/a-scenario-based-sql-interview-queries-test-modeltraining
+
+**Rapidly changing dimension[RDC]** : 
+* https://dwbi.org/data-modelling/dimensional-model/20-implementing-rapidly-changing-dimension
+
+**EMP and DEPT table script** : 
+* https://arjunjune.wordpress.com/2013/01/15/emp-and-dept-table-script-sql-server/
+
+* https://www.encodedna.com/2012/12/create-dummy-database-tables.htm
+
+**Customer table script** : 
+* https://www.w3resource.com/sql/sql-table.php
+
+**Data Types(SQL Server)** : 
+* https://www.connectionstrings.com/sql-server-data-types-reference/
 
 	
 
