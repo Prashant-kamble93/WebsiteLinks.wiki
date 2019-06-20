@@ -25,14 +25,14 @@
 
 * http://www.c-sharpcorner.com/UploadFile/rohatash/select-insert-update-delete-using-stored-procedure-in-sql/
 
-**Functions**
+**Functions** :
 * http://www.c-sharpcorner.com/UploadFile/b926a6/function-operation-in-sql-database/
 
 * http://www.c-sharpcorner.com/UploadFile/3194c4/user-defined-functions-in-sql-server/
-
+ 
 * http://www.c-sharpcorner.com/UploadFile/37db1d/creating-and-managing-user-defined-functions-in-sql-server-2008/
 
-**Functions vs Procedure**
+**Functions vs Procedure** : 
 * https://stackoverflow.com/questions/1179758/function-vs-stored-procedure-in-sql-server
 
 **Transaction** : 
