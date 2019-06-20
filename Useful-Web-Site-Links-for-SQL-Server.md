@@ -157,6 +157,14 @@ WHERE `ID` IN (1,3);
 **Sql joins** : 
 * https://www.c-sharpcorner.com/UploadFile/ff0d0f/joins-in-sql-server/
 
+**How join two tables using sql without common column** ?
+* https://stackoverflow.com/questions/32081224/how-join-two-tables-using-sql-without-common-column
+
+* https://www.codeproject.com/Questions/766095/Join-two-table-without-common-field
+
+**Difference between Inner join and Left join** :
+* http://a4academics.com/tutorials/24-sql-tutorial/729-difference-between-inner-join-and-left-join
+
 **SQL server** : 
 * https://www.c-sharpcorner.com/technologies/sql-server
 
@@ -266,6 +274,8 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **View in SQL Server** : 
 * https://www.c-sharpcorner.com/UploadFile/63f5c2/view-in-sql-server/
 
+* https://www.c-sharpcorner.com/article/concept-of-views-in-sql-server/
+
 **Covering Index** : 
 * https://www.c-sharpcorner.com/UploadFile/b075e6/improving-sql-performance-using-covering-indexes/
 
@@ -302,6 +312,11 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 * https://www.tutorialgateway.org/sql-server-cte/
 
 * https://www.c-sharpcorner.com/UploadFile/ff2f08/common-table-expression-cte-in-sql-server/
+
+* https://www.c-sharpcorner.com/UploadFile/b5eb6a/common-table-expression-in-sql-server/
+
+**Difference between CTE and View - SQL** : 
+* http://knowitbasic.blogspot.com/2013/10/difference-between-cte-and-view-sql.html
 
 **Online SQL Server** : 
 * http://rextester.com/l/sql_server_online_compiler
@@ -549,6 +564,28 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 
 **Differences Among CTE, Derived Table, Temp Table, Sub Query And Temp Variable** : 
 * https://www.c-sharpcorner.com/article/difference-among-cte-derived-table-temp-table-sub-query/
+
+**Generate dataset for sql server** : 
+* https://mockaroo.com/
+
+* http://generatedata.com/
+
+**Surrogate Key vs Natural Key Differences and When to Use in SQL Server** : 
+* https://www.mssqltips.com/sqlservertip/5431/surrogate-key-vs-natural-key-differences-and-when-to-use-in-sql-server/
+
+**Using DATEADD, DATEDIFF and DATEPART T-SQL Functions in Simple Terms** : 
+* https://codingsight.com/using-dateadd-datediff-and-datepart-t-sql-functions-in-simple-terms/
+
+**How can I select the first day of a month in SQL** : 
+* https://stackoverflow.com/questions/1520789/how-can-i-select-the-first-day-of-a-month-in-sql
+
+**SQL SERVER – Query to Find First and Last Day of Current Month – Date Function** : 
+* https://blog.sqlauthority.com/2007/05/13/sql-server-query-to-find-first-and-last-day-of-current-month/
+
+**SQL Query to find the last day of the month** : 
+* https://stackoverflow.com/questions/16646585/sql-query-to-find-the-last-day-of-the-month
+
+
 
 
 
