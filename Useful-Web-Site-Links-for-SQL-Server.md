@@ -120,6 +120,12 @@ WHERE `ID` IN (1,3);
 **real-world-examples-of-3-table-joins-in-SQL** : 
 * https://www.quora.com/What-are-some-real-world-examples-of-3-table-joins-in-SQL
 
+**Pivot and Unpivot** : 
+* https://www.c-sharpcorner.com/UploadFile/f0b2ed/pivot-and-unpovit-in-sql-server/
+
+**Use Of PIVOT in SQL Server without aggregate function(Dynamic PIVOT)** : 
+* https://www.c-sharpcorner.com/forums/use-of-pivot-in-sql-server-without-aggregate-function
+
 **Cursor** :
 * http://www.c-sharpcorner.com/UploadFile/63f5c2/cursor-in-sql-server/
 
@@ -322,29 +328,43 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **Store multiple values in Variable** : 
 * https://stackoverflow.com/questions/17745421/sql-server-store-multiple-values-in-sql-variable
 
-ex. declare @caroptions table
-(
-    car varchar(1000)
-)
+  ex. declare @caroptions table
+  (
+     car varchar(1000)
+   )
 
-insert into @caroptions values ('BMW')
-insert into @caroptions values ('Toyota')
-insert into @caroptions values ('Nissan')
+  insert into @caroptions values ('BMW')
+  insert into @caroptions values ('Toyota')
+  insert into @caroptions values ('Nissan')
 
-select * from @caroptions
+  select * from @caroptions
 
-Declare @a varchar(max)
+  Declare @a varchar(max)
 
-select @a=stuff(
-(select ','+car from @caroptions
-for xml path('')),1,1,''
-)
-select @a
+  select @a=stuff(
+  (select ','+car from @caroptions
+  for xml path('')),1,1,''
+  )
+  select @a
 
 
 **Convert rows into comma separated values in a column** : 
 * http://www.sqlrelease.com/convert-rows-into-comma-separated-values-in-a-column
 
+**Converting row values in a table to a single concatenated string** : 
+*https://www.sqlmatters.com/Articles/Converting%20row%20values%20in%20a%20table%20to%20a%20single%20concatenated%20string.aspx
+
+**How Stuff and 'For Xml Path' work in Sql Server** : 
+* https://stackoverflow.com/questions/31211506/how-stuff-and-for-xml-path-work-in-sql-server
+
+* http://www.venkateswarlu.co.in/SQLServer/STUFF_AND_FOR_XML_PATH_for_String_Concatenation.aspx
+
+**Merge** : 
+* https://www.tutorialgateway.org/sql-merge-statement/
+
+* https://www.red-gate.com/simple-talk/sql/learn-sql-server/the-merge-statement-in-sql-server-2008/
+
+* https://docs.microsoft.com/en-us/sql/t-sql/statements/merge-transact-sql?view=sql-server-2017
 
 
 
