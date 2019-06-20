@@ -54,6 +54,8 @@
 **Multiple foreign keys** : 
 * https://www.sqlservercentral.com/Forums/Topic1540629-3077-1.aspx
 
+* https://stackoverflow.com/questions/2865662/sql-alter-add-multiple-fks
+
 **Update multiple columns** : 
 * http://www.dofactory.com/sql/update
 
@@ -109,3 +111,6 @@ WHERE `ID` IN (1,3);
 * https://stackoverflow.com/questions/3630949/why-cant-i-group-by-1-when-its-ok-to-order-by-1
 
 * https://stackoverflow.com/questions/7392730/what-does-sql-clause-group-by-1-mean
+
+**Dynamic SQL server ** : 
+* https://www.codeproject.com/Articles/20815/Building-Dynamic-SQL-In-a-Stored-Procedure
