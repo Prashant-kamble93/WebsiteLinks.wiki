@@ -366,6 +366,16 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 
 * https://docs.microsoft.com/en-us/sql/t-sql/statements/merge-transact-sql?view=sql-server-2017
 
+**Khan Academy(SQL Server Tutorial)** : 
+* https://www.khanacademy.org/computing/computer-programming/sql
+
+* http://sqlzoo.net/wiki/SQL_Tutorial
+
+**Difference Between Row_Number() Rank() And Dense_Rank()** : 
+* https://www.c-sharpcorner.com/UploadFile/85ed7a/difference-between-rownumber-rank-and-denserank-in/
+
+* http://www.madeiradata.com/difference-between-row-number-rank-dense-rank-ntile/
+
 
 
 
