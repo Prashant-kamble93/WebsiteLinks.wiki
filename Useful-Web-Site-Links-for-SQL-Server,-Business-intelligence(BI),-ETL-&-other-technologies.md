@@ -25,6 +25,8 @@
 
 * http://www.c-sharpcorner.com/UploadFile/rohatash/select-insert-update-delete-using-stored-procedure-in-sql/
 
+* https://www.w3resource.com/sql/sql-procedure.php
+
 **Functions** :
 * http://www.c-sharpcorner.com/UploadFile/b926a6/function-operation-in-sql-database/
 
@@ -76,3 +78,34 @@ WHERE `ID` IN (1,3);
 
 **real-world-examples-of-3-table-joins-in-SQL** : 
 * https://www.quora.com/What-are-some-real-world-examples-of-3-table-joins-in-SQL
+
+**Cursor** :
+* http://www.c-sharpcorner.com/UploadFile/63f5c2/cursor-in-sql-server/
+
+**Window Function** :
+* https://www.sqlshack.com/use-window-functions-sql-server/
+
+**Triggers** : 
+* https://www.c-sharpcorner.com/UploadFile/63f5c2/triggers-in-sql-server/
+
+* https://www.c-sharpcorner.com/UploadFile/a53f1a/triggers-in-sql-server/
+
+**Sql joins** : 
+* https://www.c-sharpcorner.com/UploadFile/ff0d0f/joins-in-sql-server/
+
+**SQL server** : 
+* https://www.c-sharpcorner.com/technologies/sql-server
+
+**SQL server- why select is called DML?** : 
+* https://www.c-sharpcorner.com/blogs/why-select-is-called-dml
+
+**Ways Of Finding Foreign Key In SQL Server** : 
+* https://www.c-sharpcorner.com/blogs/how-can-i-list-foreign-key-in-sql-server
+
+**SQL server query questions** : 
+* https://www.c-sharpcorner.com/article/most-asked-sql-queries-in-interview-questions/
+
+**Why cant i group by 1 when its ok to order by 1** : 
+* https://stackoverflow.com/questions/3630949/why-cant-i-group-by-1-when-its-ok-to-order-by-1
+
+* https://stackoverflow.com/questions/7392730/what-does-sql-clause-group-by-1-mean
