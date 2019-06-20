@@ -514,7 +514,42 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **Data Types(SQL Server)** : 
 * https://www.connectionstrings.com/sql-server-data-types-reference/
 
-	
+**CAST() vs TRY_CAST in SQL Server** : 
+* https://database.guide/cast-vs-try_cast-in-sql-server-whats-the-difference/
+
+**CONVERT() vs TRY_CONVERT in SQL Server** : 
+* https://database.guide/convert-vs-try_convert-in-sql-server-whats-the-difference/
+
+**45 Essential SQL Interview Questions(SQL Server)** : 
+* https://www.toptal.com/sql/interview-questions
+
+**Database Schemas(SQL Server)** : 
+* https://www.quackit.com/sql_server/sql_server_2008/tutorial/sql_server_database_schemas.cfm
+
+**What is the importance of schema in sql server?**
+* https://stackoverflow.com/questions/2221929/what-is-the-importance-of-schema-in-sql-server	
+
+**SQL Server Index Architecture and Design Guide** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/sql-server-index-design-guide?view=sql-server-2017
+
+**The Search Tree (B-Tree) Makes the Index Fast** : 
+* https://use-the-index-luke.com/sql/anatomy/the-tree
+
+**AdventureWorks - tables information(SQL Server)** : 
+* http://elsasoft.com/samples/sqlserver_adventureworks/SqlServer.SPRING.KATMAI.AdventureWorks/allTables.htm
+
+**Adventureworks Sample Database(BI/SQL Server)** : 
+* http://www.wilsonmar.com/sql_adventureworks.htm
+
+**Merge Replication(SQL Server/BI)** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/replication/merge/merge-replication?view=sql-server-2017
+
+**NEWID(SQL Server)** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/functions/newid-transact-sql?view=sql-server-2017
+
+**Differences Among CTE, Derived Table, Temp Table, Sub Query And Temp Variable** : 
+* https://www.c-sharpcorner.com/article/difference-among-cte-derived-table-temp-table-sub-query/
+
 
 
 
