@@ -131,7 +131,6 @@ WHERE `ID` IN (1,3);
 
 * https://www.c-sharpcorner.com/UploadFile/a53f1a/triggers-in-sql-server/
 
-
 **Sql joins** : 
 * https://www.c-sharpcorner.com/UploadFile/ff0d0f/joins-in-sql-server/
 
@@ -231,8 +230,6 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 
      * https://sqlity.net/en/1490/a-join-a-day-the-hash-join/
 
-
-
 **Nested loop,Merge and Hash join** :
 * http://www.madeiradata.com/loop-hash-and-merge-join-types/
 
@@ -266,6 +263,88 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 
 **Try-Catch** : 
 * https://www.tutorialgateway.org/sql-try-catch/
+
+**Row_Number** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/functions/row-number-transact-sql?view=sql-server-2017
+
+* https://www.c-sharpcorner.com/UploadFile/b1df45/row-number-function-in-sql-server/
+
+**IIF Function** : 
+* https://www.tutorialgateway.org/sql-iif-function/
+
+**Assign variable** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/language-elements/select-local-variable-transact-sql?view=sql-server-2017
+
+**CTE [Common Table Expression]** : 
+* https://www.tutorialgateway.org/sql-server-cte/
+
+* https://www.c-sharpcorner.com/UploadFile/ff2f08/common-table-expression-cte-in-sql-server/
+
+**Online SQL Server** : 
+* http://rextester.com/l/sql_server_online_compiler
+
+**Regex in SQL Server** : 
+* https://stackoverflow.com/questions/8928378/using-regex-in-sql-server
+
+**Array in SQL Server** : 
+* https://www.codeproject.com/Questions/473174/CreateplusArrayplusinplusSqlplusServer
+
+**ACID Properties** : 
+* https://www.tutorialgateway.org/acid-properties-in-sql-server/
+
+**Split Function** : 
+* https://www.aspsnippets.com/Articles/Split-function-in-SQL-Server-Example-Function-to-Split-Comma-separated-Delimited-string-in-SQL-Server-2005-2008-and-2012.aspx
+
+**SQL Server Tips and Tricks** : 
+* https://blog.sqlauthority.com/category/sql-tips-and-tricks/
+
+**Employee Table Structure and Schema** : 
+* https://dev.mysql.com/doc/employee/en/sakila-structure.html
+
+* http://www.cems.uwe.ac.uk/~pchatter/resources/html/emp_dept_data+schema.html
+
+**Sample Databases** : 
+* https://www3.ntu.edu.sg/home/ehchua/programming/sql/SampleDatabases.html
+
+**How does Google query an index of seemingly billions of web pages in a fraction of a second to produce a search result?** : 
+* https://www.quora.com/How-does-Google-query-an-index-of-seemingly-billions-of-web-pages-in-a-fraction-of-a-second-to-produce-a-search-result
+
+**Reverse String** : 
+* https://www.tutorialgateway.org/sql-reverse-string/
+
+**Types Keys** : 
+* https://www.c-sharpcorner.com/UploadFile/f0b2ed/types-of-keys-in-database/
+
+
+**Change Data Capture** : 
+* https://www.tutorialgateway.org/sql-server-change-data-capture/
+
+**Store multiple values in Variable** : 
+* https://stackoverflow.com/questions/17745421/sql-server-store-multiple-values-in-sql-variable
+
+ex. declare @caroptions table
+(
+    car varchar(1000)
+)
+
+insert into @caroptions values ('BMW')
+insert into @caroptions values ('Toyota')
+insert into @caroptions values ('Nissan')
+
+select * from @caroptions
+
+Declare @a varchar(max)
+
+select @a=stuff(
+(select ','+car from @caroptions
+for xml path('')),1,1,''
+)
+select @a
+
+
+**Convert rows into comma separated values in a column** : 
+* http://www.sqlrelease.com/convert-rows-into-comma-separated-values-in-a-column
+
 
 
 
