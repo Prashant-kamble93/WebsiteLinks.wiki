@@ -438,17 +438,17 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **Create a table structure in SQL without using the create command** : 
 * https://stackoverflow.com/questions/30747747/how-to-create-a-table-structure-in-sql-without-using-the-create-command
 
-**Order Of Execution Of An SQL Query**(SQL Server) : 
+**Order Of Execution Of An SQL Query** : 
 * https://www.designcise.com/web/tutorial/what-is-the-order-of-execution-of-an-sql-query
 
-**sp_who** : 
+**sp_who (SQL Server)** : 
 * https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-who-transact-sql?view=sql-server-2017
 
 * https://www.c-sharpcorner.com/UploadFile/93126e/sp_who-stored-procedure-in-sql-server-2012/
 
 * http://sqlserverplanet.com/dba/using-sp_who
 
-**sp_who2** : 
+**sp_who2 (SQL Server)** : 
 * https://www.codeproject.com/Tips/862872/sp-who-to-find-dead-locks-in-SQL-Server
 
 * http://sqlserverplanet.com/dba/using-sp_who2
