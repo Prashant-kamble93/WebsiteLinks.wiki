@@ -137,7 +137,7 @@ WHERE `ID` IN (1,3);
 **Unpivot** : 
 * https://www.tutorialgateway.org/unpivot-in-sql/
 
-**real-world-examples-of-3-table-joins-in-SQL** : 
+**Real-world-examples-of-3-table-joins-in-SQL** : 
 * https://www.quora.com/What-are-some-real-world-examples-of-3-table-joins-in-SQL
 
 **Pivot and Unpivot** : 
