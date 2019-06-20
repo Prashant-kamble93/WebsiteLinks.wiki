@@ -1,38 +1,33 @@
-**Java compiler** https://www.tutorialspoint.com/compile_java_online.php
+**Java compiler** : https://www.tutorialspoint.com/compile_java_online.php
 
-**Talend** https://www.talendbyexample.com/talend-tlogrow-component.html
+**Talend** : https://www.talendbyexample.com/talend-tlogrow-component.html
 
-**Talend help** https://help.talend.com/reader/QgrwjIQJDI2TJ1pa2caRQA/rvIDyyz_tAaUI42YybAZ6w
+**Talend help** : https://help.talend.com/reader/QgrwjIQJDI2TJ1pa2caRQA/rvIDyyz_tAaUI42YybAZ6w
 
-**What is ETL and Why do I Need It?**
+**What is ETL and Why do I Need It?** :
 * https://www.csgsolutions.com/blog/what-is-etl/
 
-**ETL help**
+**ETL help** :
 https://help.talend.com/reader/WWQ40R_iTE5~~9VkUQrjgQ/gDLE3n7ZkrbHVl8Joqu1HA
 
-**SQL server**
+**SQL server** :
 * http://searchsqlserver.techtarget.com/feature/Using-the-ORDER-BY-clause-of-the-SELECT-query-in-SQL
 
 * https://msbiskills.com/2018/01/
 
-**ETL**
+**ETL** :
 * http://www.tricksfind.in
 
-"C:/Users/Prashant.kamble/Downloads/TOS_DI-20180116_1512-V6.5.1/workspace/output/"+ "_" + TalendDate.formatDate
+**OLTP vs OLAP** :
+* http://www.bogotobogo.com/Hadoop/BigData_hadoop_OLTP_vs_OLAP.php
 
-("yyyyMMddHHmmssSSS", TalendDate.getCurrentDate()) + ".csv"
-------------------------------------------------------------------------------------------------------
-OLTP vs OLAP=>
+* https://stackoverflow.com/questions/21900185/what-are-oltp-and-olap-what-is-the-difference-between-them
 
-http://www.bogotobogo.com/Hadoop/BigData_hadoop_OLTP_vs_OLAP.php
-https://stackoverflow.com/questions/21900185/what-are-oltp-and-olap-what-is-the-difference-between-them
-------------------------------------------------------------------------------------------------------
-Indexes=>
-https://www.mssqltips.com/sqlservertip/1206/understanding-sql-server-indexing/
+**Indexes **:
+* https://www.mssqltips.com/sqlservertip/1206/understanding-sql-server-indexing/
 
-------------------------------------------------------------------------------------------------------
-SQL training=>
-https://winand.at/
+**SQL training** :
+* https://winand.at/
 ------------------------------------------------------------------------------------------------------
 Indexes=>
 https://www.codeproject.com/Articles/837192/B-tree-Indexes
