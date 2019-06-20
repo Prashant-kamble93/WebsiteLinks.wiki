@@ -53,6 +53,12 @@
 
 * https://www.c-sharpcorner.com/UploadFile/0c1bb2/insertselectupdate-delete-records-in-single-stored-proce/
 
+**How can I join on a stored procedure? **
+* https://stackoverflow.com/questions/921190/how-can-i-join-on-a-stored-procedure
+
+**Stored Procedure Vs Function** :
+* https://www.c-sharpcorner.com/UploadFile/2072a9/store-procedure-vs-function-in-sql-server/
+
 **Functions** :
 * http://www.c-sharpcorner.com/UploadFile/b926a6/function-operation-in-sql-database/
 
@@ -436,7 +442,43 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **Deadlock(SQL Server)** : 
 * https://www.c-sharpcorner.com/UploadFile/rohatash/deadlock-in-sql-server-2012/
 
+**CASE WHEN statement for ORDER BY clause** : 
+* https://stackoverflow.com/questions/19486882/case-when-statement-for-order-by-clause
 
+**DDL, DML, DQL, DCL, TCL(SQL Server)** : 
+* https://www.c-sharpcorner.com/blogs/ddl-dml-dql-dcl-tcl-in-sql1
+
+**Generate XML Using FOR XML(SQL Server)** : 
+* https://www.codeproject.com/Tips/393872/Generate-XML-Using-FOR-XML
+
+**Index Seek vs Index Scan** : 
+* https://stackoverflow.com/questions/40486539/index-seek-vs-index-scan-in-sql-server/40486614
+
+* https://stackoverflow.com/questions/1136524/sql-server-plans-difference-between-index-scan-index-seek
+
+**Surrogate Key in SQL Server** : 
+* https://www.c-sharpcorner.com/UploadFile/ff2f08/surrogate-key-in-sql-server/
+
+**What is the difference between a primary key and a surrogate key?** : 
+* https://stackoverflow.com/questions/36773011/what-is-the-difference-between-a-primary-key-and-a-surrogate-key
+
+**Using the SQL Server MERGE Statement to Process Type 2 Slowly Changing Dimensions** : 
+* https://www.mssqltips.com/sqlservertip/2883/using-the-sql-server-merge-statement-to-process-type-2-slowly-changing-dimensions/
+
+**SQL Server Clustered Index Behavior Explained via Execution Plans** : 
+* https://www.mssqltips.com/sqlservertip/5650/sql-server-clustered-index-behavior-explained-via-execution-plans/
+
+**Difference Between Union and Union All** : 
+* https://www.c-sharpcorner.com/UploadFile/ff2f08/difference-between-union-and-union-all-in-sql-server/
+
+**RAISERROR(SQL Server)** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/language-elements/raiserror-transact-sql?view=sql-server-2017
+
+* https://www.codeproject.com/Articles/38991/A-Closer-Look-Inside-RAISERROR-SQLServer-2005
+
+
+
+	
 
 
 
