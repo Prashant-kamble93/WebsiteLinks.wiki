@@ -112,6 +112,11 @@ WHERE `ID` IN (1,3);
 
 * http://www.sqlrelease.com/dynamic-pivot-query-in-sql-server
 
+* https://www.tutorialgateway.org/pivot-sql/
+
+**Unpivot** : 
+* https://www.tutorialgateway.org/unpivot-in-sql/
+
 **real-world-examples-of-3-table-joins-in-SQL** : 
 * https://www.quora.com/What-are-some-real-world-examples-of-3-table-joins-in-SQL
 
@@ -126,11 +131,14 @@ WHERE `ID` IN (1,3);
 
 * https://www.c-sharpcorner.com/UploadFile/a53f1a/triggers-in-sql-server/
 
+
 **Sql joins** : 
 * https://www.c-sharpcorner.com/UploadFile/ff0d0f/joins-in-sql-server/
 
 **SQL server** : 
 * https://www.c-sharpcorner.com/technologies/sql-server
+
+* https://www.tutorialgateway.org/sql/
 
 **SQL server- why select is called DML?** : 
 * https://www.c-sharpcorner.com/blogs/why-select-is-called-dml
@@ -201,6 +209,8 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **SQL Server Execution Plan** : 
 * https://www.c-sharpcorner.com/article/sql-server-execution-plans/
 
+* https://www.red-gate.com/simple-talk/sql/performance/graphical-execution-plans-for-simple-sql-queries/
+
 **Logical joins vs Physical joins** : 
 * https://sqlwithmanoj.com/2010/10/06/physical-join-vs-logical-join/
 
@@ -219,6 +229,10 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
     3. **Hash join** : 
      * https://blogs.msdn.microsoft.com/craigfr/2006/08/10/hash-join/
 
+     * https://sqlity.net/en/1490/a-join-a-day-the-hash-join/
+
+
+
 **Nested loop,Merge and Hash join** :
 * http://www.madeiradata.com/loop-hash-and-merge-join-types/
 
@@ -229,7 +243,29 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **Insert multiple records** : 
 * https://blog.sqlauthority.com/2007/06/08/sql-server-insert-multiple-records-using-one-insert-statement-use-of-union-all/
 
+**View in SQL Server** : 
+* https://www.c-sharpcorner.com/UploadFile/63f5c2/view-in-sql-server/
 
+**Covering Index** : 
+* https://www.c-sharpcorner.com/UploadFile/b075e6/improving-sql-performance-using-covering-indexes/
+
+* https://www.red-gate.com/simple-talk/sql/learn-sql-server/using-covering-indexes-to-improve-query-performance/
+
+**Scenario based Questions and queries** : 
+* http://www.sqlscientist.com/2014/03/sql-server-interview-questions.html
+
+* https://www.c-sharpcorner.com/blogs/a-scenario-based-sql-interview-queries-test-modeltraining
+
+**Complex queries** : 
+* http://www.bullraider.com/database/sql-tutorial/7-complex-queries-in-sql
+
+* https://www.c-sharpcorner.com/article/50-important-queries-in-sql-server/
+
+**Sql server arithmetic operators** : 
+* https://www.tutorialgateway.org/sql-arithmetic-operators/
+
+**Try-Catch** : 
+* https://www.tutorialgateway.org/sql-try-catch/
 
 
 
