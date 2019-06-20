@@ -1,5 +1,8 @@
 # SQL Server 
 
+**SQL Server architecture** : 
+* https://www.guru99.com/sql-server-architecture.html
+
 **Indexes** :
 * https://www.mssqltips.com/sqlservertip/1206/understanding-sql-server-indexing/
 
@@ -585,8 +588,11 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 **SQL Query to find the last day of the month** : 
 * https://stackoverflow.com/questions/16646585/sql-query-to-find-the-last-day-of-the-month
 
+**Calculate fiscal year in sql select statement?** 
+* https://stackoverflow.com/questions/20554611/calculate-fiscal-year-in-sql-select-statement
 
-
+**What is the difference between the IN operator and = operator in SQL?** 
+* https://stackoverflow.com/questions/15182746/what-is-the-difference-between-the-in-operator-and-operator-in-sql
 
 
 
