@@ -188,13 +188,13 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 * https://blogs.msdn.microsoft.com/craigfr/2006/07/19/introduction-to-joins/
 
 2. **Physical joins** : 
- 1. Nested loop join :
+   1. Nested loop join :
 * https://blogs.msdn.microsoft.com/craigfr/2006/07/26/nested-loops-join/
 
- 2. Merge join-
+  2. Merge join-
 * https://blogs.msdn.microsoft.com/craigfr/2006/08/03/merge-join/
 
- 3. Hash join-
+  3. Hash join-
 * https://blogs.msdn.microsoft.com/craigfr/2006/08/10/hash-join/
 
 **Nested loop,Merge and Hash join** :
