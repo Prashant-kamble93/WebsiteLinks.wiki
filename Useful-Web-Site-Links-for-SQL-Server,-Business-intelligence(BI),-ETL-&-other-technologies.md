@@ -7,6 +7,8 @@
 
 * https://www.sqlpassion.at/archive/2015/06/29/primary-key-vs-clustered-index/
 
+* https://docs.microsoft.com/en-us/sql/relational-databases/indexes/clustered-and-nonclustered-indexes-described?view=sql-server-2017 
+
 **SQL training** :
 * https://winand.at/
 
@@ -144,5 +146,31 @@ WHERE `ID` IN (1,3);
 
 **Heaps in SQL Server** :
 * https://docs.microsoft.com/en-us/sql/relational-databases/indexes/heaps-tables-without-clustered-indexes?view=sql-server-2017
+
+**Fill factor in SQL Server** : 
+* https://www.codeproject.com/Tips/830192/Fill-factor-in-SQL-server
+
+**DMV in SQL Server** :
+* https://www.codeproject.com/Articles/16861/Dynamic-Management-Views-DMV-A-SQL-Server-Fea
+
+* https://docs.microsoft.com/en-us/sql/relational-databases/system-dynamic-management-views/system-dynamic-management-views?view=sql-server-2017
+
+**Pages in SQL Server** : 
+https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-i-need-to-worry
+
+**Execution sequence in SQL Server** : 
+* https://stackoverflow.com/questions/1130062/what-is-the-execution-sequence-of-group-by-having-and-where-clause-in-sql-serve
+
+* https://docs.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql?view=sql-server-2017#logical-processing-order-of-the-select-statement
+
+**Indexed views** : 
+* https://www.codeproject.com/Articles/199058/SQL-Server-Indexed-Views-Speed-Up-Your-Select-Quer
+
+* https://docs.microsoft.com/en-us/sql/relational-databases/views/create-indexed-views?view=sql-server-2017
+
+**Materialized View** : 
+* https://docs.microsoft.com/en-us/azure/architecture/patterns/materialized-view
+
+* http://aboutsqlserver.com/2011/03/24/indexed-materialized-views-in-microsoft-sql-server/
 
 
