@@ -9,6 +9,28 @@
 
 * https://docs.microsoft.com/en-us/sql/relational-databases/indexes/clustered-and-nonclustered-indexes-described?view=sql-server-2017 
 
+* https://www.c-sharpcorner.com/uploadfile/nipuntomar/clustered-index-and-non-clustered-index-in-sql-server/
+
+* https://www.codeproject.com/Articles/190263/Indexes-in-MS-SQL-Server
+
+  1. **Spatial index in SQL Server** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/spatial/spatial-indexes-overview?view=sql-server-2017
+
+  2. **Unique index in SQL Server** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/indexes/create-unique-indexes?view=sql-server-2017
+
+  3. **Filtered index in SQL Server** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/indexes/create-filtered-indexes?view=sql-server-2017
+
+  4. **XML index in SQL Server** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/xml/xml-indexes-sql-server?view=sql-server-2017
+
+  5. **FullText index in SQL Server** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/statements/create-fulltext-index-transact-sql?view=sql-server-2017
+
+  6. **Indexes with Included Columns in SQL Server** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/indexes/create-indexes-with-included-columns?view=sql-server-2017
+
 **SQL training** :
 * https://winand.at/
 
