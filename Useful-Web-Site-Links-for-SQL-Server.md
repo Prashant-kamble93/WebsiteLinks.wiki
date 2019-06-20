@@ -376,6 +376,67 @@ https://stackoverflow.com/questions/4657648/what-is-a-page-in-sql-server-and-do-
 
 * http://www.madeiradata.com/difference-between-row-number-rank-dense-rank-ntile/
 
+**Ranking Function**:
+* https://www.tutorialgateway.org/ranking-functions-in-sql-server/
+
+    1. Rank : 
+    * https://www.tutorialgateway.org/sql-rank-function/
+
+    2. Dense_Rank : 
+    * https://www.tutorialgateway.org/sql-dense_rank/
+
+    3. NTILE Function : 
+    * https://www.tutorialgateway.org/sql-ntile-function/
+
+   4. ROW_NUMBER : 
+   * https://www.tutorialgateway.org/sql-row_number/
+
+**Percentile_cont vs Percentile_disc** : 
+* http://www.dba-oracle.com/t_percentile_cont_vs_percentile_disc.htm
+
+**SQL queries to manage hierarchical or parent-child relational rows** : 
+* https://www.codeproject.com/articles/818694/sql-queries-to-manage-hierarchical-or-parent-child
+
+**Hierarchical Query using a Recursive CTE** : 
+* https://blog.sqlauthority.com/2012/04/24/sql-server-introduction-to-hierarchical-query-using-a-recursive-cte-a-primer/
+
+**Create a table structure in SQL without using the create command** : 
+* https://stackoverflow.com/questions/30747747/how-to-create-a-table-structure-in-sql-without-using-the-create-command
+
+**Order Of Execution Of An SQL Query**(SQL Server) : 
+* https://www.designcise.com/web/tutorial/what-is-the-order-of-execution-of-an-sql-query
+
+**sp_who** : 
+* https://docs.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-who-transact-sql?view=sql-server-2017
+
+* https://www.c-sharpcorner.com/UploadFile/93126e/sp_who-stored-procedure-in-sql-server-2012/
+
+* http://sqlserverplanet.com/dba/using-sp_who
+
+**sp_who2** : 
+* https://www.codeproject.com/Tips/862872/sp-who-to-find-dead-locks-in-SQL-Server
+
+* http://sqlserverplanet.com/dba/using-sp_who2
+
+**SQL Server SPID – What is it?** : 
+* http://sqlserverplanet.com/dba/spid-what-is-it
+
+**Troubleshooting SQL Server Slowness** : 
+* http://sqlserverplanet.com/troubleshooting/sql-server-slowness
+
+**Blocking Processes (lead blocker)** : 
+* http://sqlserverplanet.com/troubleshooting/blocking-processes-lead-blocker
+
+**Differences Among CTE, Derived Table, Temp Table, Sub Query And Temp Variable** : 
+* https://www.c-sharpcorner.com/article/difference-among-cte-derived-table-temp-table-sub-query/
+
+**DBCC INPUTBUFFER** : 
+* https://docs.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-inputbuffer-transact-sql?view=sql-server-2017
+
+**Deadlock(SQL Server)** : 
+* https://www.c-sharpcorner.com/UploadFile/rohatash/deadlock-in-sql-server-2012/
+
+
 
 
 
