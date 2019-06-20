@@ -78,6 +78,14 @@ WHERE `ID` IN (1,3);
 **SQL Server Pivot** : 
 * https://www.techonthenet.com/sql_server/pivot.php
 
+* https://stackoverflow.com/questions/15931607/convert-rows-to-columns-using-pivot-in-sql-server
+
+* https://docs.microsoft.com/en-us/sql/t-sql/queries/from-using-pivot-and-unpivot?view=sql-server-2017
+
+* http://sqlhints.com/2014/03/18/dynamic-pivot-in-sql-server/
+
+* http://www.sqlrelease.com/dynamic-pivot-query-in-sql-server
+
 **real-world-examples-of-3-table-joins-in-SQL** : 
 * https://www.quora.com/What-are-some-real-world-examples-of-3-table-joins-in-SQL
 
@@ -114,3 +122,27 @@ WHERE `ID` IN (1,3);
 
 **Dynamic SQL server ** : 
 * https://www.codeproject.com/Articles/20815/Building-Dynamic-SQL-In-a-Stored-Procedure
+
+**Split in SQL Server** : 
+* https://blog.sqlauthority.com/2018/05/04/sql-server-split-comma-separated-value-string-in-a-column-using-string_split/
+
+**Shortcut key for SQL Server** : 
+* https://docs.microsoft.com/en-us/sql/ssms/sql-server-management-studio-keyboard-shortcuts?view=sql-server-2017
+
+**Lag & Lead in SQL Server** : 
+* https://blog.sqlauthority.com/2011/11/15/sql-server-introduction-to-lead-and-lag-analytic-functions-introduced-in-
+
+**RDBMS vs No-Sql** : 
+* https://www.loginradius.com/engineering/relational-database-management-system-rdbms-vs-nosql/
+
+**RDBMS vs No-Sql vs Columnar DB** : 
+* http://www.rosebt.com/blog/row-vs-columnar-vs-nosql-databases
+* https://www.dbbest.com/blog/nosql-vs-row-vs-column/
+
+**Pages and Extents in SQL Server** :
+* https://docs.microsoft.com/en-us/sql/relational-databases/pages-and-extents-architecture-guide?view=sql-server-2017
+
+**Heaps in SQL Server** :
+* https://docs.microsoft.com/en-us/sql/relational-databases/indexes/heaps-tables-without-clustered-indexes?view=sql-server-2017
+
+
