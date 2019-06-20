@@ -60,7 +60,7 @@
 
 * http://grammarofdev.blogspot.in/2013/11/sql-update-multiple-rows-with-single.html
 
-### ex.:
+ex.:
 UPDATE `membership_list`
   SET `Country` = CASE `ID`
     WHEN '1' THEN 'Antarctica'
